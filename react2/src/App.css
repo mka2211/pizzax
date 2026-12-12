@@ -1,0 +1,10 @@
+.mybtn {
+    cursor: pointer;
+    transition: 0.3s;
+    border: none;
+}
+
+.mybtn:hover {
+    background: linear-gradient(145deg,#FF5924,#FFA229) !important;
+    transform: scale(1.05);
+}
